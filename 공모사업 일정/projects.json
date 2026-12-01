@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "source": "각 기관 공모 게시판 자동 수집 (Playwright)",
   "projects": {
     "uiwoon": [],
@@ -71,6 +71,33 @@
     ],
     "gyeongje": [
       {
+        "name": "사회연대경제 사진공모전 「일상 속 가치있는 순간을 PI...",
+        "period": "2026.09.15 ~ 2026.10.25",
+        "org": "경기도청",
+        "dept": "통합공모",
+        "boardUrl": "https://www.gg.go.kr/gongmo/bbs/boardView.do?bsIdx=923&bIdx=110906123&page=1&menuId=4433&bcIdx=0",
+        "src": "auto",
+        "posted": "2026.10.25"
+      },
+      {
+        "name": "2026년 노동안전보건 사진·숏폼 동영상 공모전",
+        "period": "2026.08.03 ~ 2026.08.31",
+        "org": "경기도청",
+        "dept": "통합공모",
+        "boardUrl": "https://www.gg.go.kr/gongmo/bbs/boardView.do?bsIdx=923&bIdx=110904445&page=1&menuId=4433&bcIdx=0",
+        "src": "auto",
+        "posted": "2026.08.31"
+      },
+      {
+        "name": "경기도 사회혁신공간 입주기업 추가모집 공고",
+        "period": "",
+        "org": "경기도사회적경제원",
+        "dept": "사회적경제지원팀",
+        "boardUrl": "https://gsic.or.kr/home/kor/M678040483/board.do?idx=cb00d1a0008a85e71a41b8741facbffec7f95997c130513d998b61614ff80da3&act=detail",
+        "src": "auto",
+        "posted": "2026.11.09"
+      },
+      {
         "name": "「제8회 대한민국 사회연대경제박람회 및 국제컨퍼런스」 전시체험부스 참여기업 및 소셜다잇소 입점기업 모집에 많은 관심 가져주셔서",
         "period": "",
         "org": "경기도사회적경제원",
@@ -78,16 +105,6 @@
         "boardUrl": "https://gsic.or.kr/home/kor/M678040483/board.do?idx=cb00d1a0008a85e71a41b8741facbffe6e81e4a4a8fe359c7815b8bbac322f11&act=detail",
         "src": "auto",
         "posted": "2026.10.20"
-      },
-      {
-        "name": "2026년 경기도사회적경제원 4분기 성평등 캠페인 슬로건은 “포용적 조직문화_서로 다른 우리가 함께 일하기” 입니다.    이",
-        "period": "",
-        "org": "경기도사회적경제원",
-        "dept": "사회적경제지원팀",
-        "boardUrl": "https://gsic.or.kr/home/kor/M678040483/board.do?idx=cb00d1a0008a85e71a41b8741facbffe5902afdc816c96016c4e52f9c17dfff3&act=detail",
-        "src": "auto",
-        "posted": "2026.09.23",
-        "kind": "event"
       },
       {
         "name": "2026년 사회혁신공간 공유재산(무인매점) 사업자 공개모집",
@@ -99,13 +116,14 @@
         "posted": "2026.11.10"
       },
       {
-        "name": "경기도 사회혁신공간 입주기업 추가모집 공고",
+        "name": "2026년 경기도사회적경제원 4분기 성평등 캠페인 슬로건은 “포용적 조직문화_서로 다른 우리가 함께 일하기” 입니다.    이",
         "period": "",
         "org": "경기도사회적경제원",
         "dept": "사회적경제지원팀",
-        "boardUrl": "https://gsic.or.kr/home/kor/M678040483/board.do?idx=cb00d1a0008a85e71a41b8741facbffec7f95997c130513d998b61614ff80da3&act=detail",
+        "boardUrl": "https://gsic.or.kr/home/kor/M678040483/board.do?idx=cb00d1a0008a85e71a41b8741facbffe5902afdc816c96016c4e52f9c17dfff3&act=detail",
         "src": "auto",
-        "posted": "2026.11.09"
+        "posted": "2026.09.23",
+        "kind": "event"
       },
       {
         "name": "2026년 사회환경 문제해결 권역별 라운드테이블 참여자 모집(의제 제안) 안내(9/1~10/16)",
@@ -145,24 +163,6 @@
         "src": "auto",
         "posted": "2026.07.13",
         "target": "사회적경제조직 신청유형 기업"
-      },
-      {
-        "name": "사회연대경제 사진공모전 「일상 속 가치있는 순간을 PI...",
-        "period": "2026.09.15 ~ 2026.10.25",
-        "org": "경기도청",
-        "dept": "통합공모",
-        "boardUrl": "https://www.gg.go.kr/gongmo/bbs/boardView.do?bsIdx=923&bIdx=110906123&page=1&menuId=4433&bcIdx=0",
-        "src": "auto",
-        "posted": "2026.10.25"
-      },
-      {
-        "name": "2026년 노동안전보건 사진·숏폼 동영상 공모전",
-        "period": "2026.08.03 ~ 2026.08.31",
-        "org": "경기도청",
-        "dept": "통합공모",
-        "boardUrl": "https://www.gg.go.kr/gongmo/bbs/boardView.do?bsIdx=923&bIdx=110904445&page=1&menuId=4433&bcIdx=0",
-        "src": "auto",
-        "posted": "2026.08.31"
       }
     ],
     "anjeun": [],
@@ -450,6 +450,15 @@
     ],
     "mirae": [
       {
+        "name": "「2026년 안산시 국가기술거래플랫폼」 기술코칭 참여기업 추가모집 공고",
+        "period": "",
+        "org": "경기테크노파크",
+        "dept": "기업지원팀",
+        "boardUrl": "https://pms.gtp.or.kr/web/business/webBusinessView.do?b_idx=172352",
+        "src": "auto",
+        "posted": "2026.11.19"
+      },
+      {
         "name": "2026년 양평군 중소기업 온라인 플랫폼 마케팅 지원사업 추가 모집 공고",
         "period": "",
         "org": "경기테크노파크",
@@ -468,22 +477,13 @@
         "posted": "2026.11.17"
       },
       {
-        "name": "「광명상생플랫폼 로고 공모」공고",
+        "name": "2026년 양평군 중소기업 온라인 플랫폼 마케팅 지원사업 「매력양평몰」 입점 및 할인쿠폰 지원사업 모집 공고",
         "period": "",
         "org": "경기테크노파크",
         "dept": "기업지원팀",
-        "boardUrl": "https://pms.gtp.or.kr/web/business/webBusinessView.do?b_idx=172353",
+        "boardUrl": "https://pms.gtp.or.kr/web/business/webBusinessView.do?b_idx=172357",
         "src": "auto",
-        "posted": "2026.11.11"
-      },
-      {
-        "name": "「2026년 안산시 국가기술거래플랫폼」 기술코칭 참여기업 추가모집 공고",
-        "period": "",
-        "org": "경기테크노파크",
-        "dept": "기업지원팀",
-        "boardUrl": "https://pms.gtp.or.kr/web/business/webBusinessView.do?b_idx=172352",
-        "src": "auto",
-        "posted": "2026.11.19"
+        "posted": "2026.12.01"
       }
     ],
     "yeoseong": [
