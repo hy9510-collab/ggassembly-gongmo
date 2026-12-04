@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "source": "각 기관 공모 게시판 자동 수집 (Playwright)",
   "projects": {
     "uiwoon": [],
@@ -89,6 +89,15 @@
         "posted": "2026.08.31"
       },
       {
+        "name": "경기도사회적경제원 공고 제2026-125호 사회혁신공간 무인매점 사업자 공개모집 공고 사회혁신공간 무인매점(자동판매기) 사",
+        "period": "",
+        "org": "경기도사회적경제원",
+        "dept": "사회적경제지원팀",
+        "boardUrl": "https://gsic.or.kr/home/kor/M678040483/board.do?idx=cb00d1a0008a85e71a41b8741facbffed496229a073b196f441a81703dfe9fd1&act=detail",
+        "src": "auto",
+        "posted": "2026.11.10"
+      },
+      {
         "name": "[경기도사회적경제원 공고 제2026-124호] 경기도 사회혁신공간 입주기업 추가 모집 공고 경기도사회적경제원에서 운영하는 경기",
         "period": "",
         "org": "경기도사회적경제원",
@@ -99,6 +108,25 @@
         "target": "도내 사회연대경제조직, 소셜벤처기업"
       },
       {
+        "name": "경기도사회적경제원에서는 경기도사회혁신공간에 입주할 기업을 추가 모집합니다. 도내 사회연대경제조직과 소셜벤처기업의 많은",
+        "period": "2026.12.04 ~ 2026.12.17",
+        "org": "경기도사회적경제원",
+        "dept": "사회적경제지원팀",
+        "boardUrl": "https://gsic.or.kr/home/kor/M678040483/board.do?idx=cb00d1a0008a85e71a41b8741facbffe0ea8b77f0a566b1b0df978803f96afe8&act=detail",
+        "src": "auto",
+        "posted": "2026.12.04",
+        "target": "도내 사회연대경제조직, 소셜벤처기업"
+      },
+      {
+        "name": "경기도사회적경제원은 경기도사회혁신공간 입주기업의 성장과 사회혁신 생태계 조성을 함께할 지원기관을 모집합니다. 전문성과 경험",
+        "period": "2026.12.04 ~ 2026.12.17",
+        "org": "경기도사회적경제원",
+        "dept": "사회적경제지원팀",
+        "boardUrl": "https://gsic.or.kr/home/kor/M678040483/board.do?idx=cb00d1a0008a85e71a41b8741facbffe563c23cb9705cc00644fa3e7f5bec5cc&act=detail",
+        "src": "auto",
+        "posted": "2026.12.04"
+      },
+      {
         "name": "「제8회 대한민국 사회연대경제박람회 및 국제컨퍼런스」 전시체험부스 참여기업 및 소셜다잇소 입점기업 모집에 많은 관심 가져주셔서",
         "period": "",
         "org": "경기도사회적경제원",
@@ -106,15 +134,6 @@
         "boardUrl": "https://gsic.or.kr/home/kor/M678040483/board.do?idx=cb00d1a0008a85e71a41b8741facbffe6e81e4a4a8fe359c7815b8bbac322f11&act=detail",
         "src": "auto",
         "posted": "2026.10.20"
-      },
-      {
-        "name": "경기도사회적경제원 공고 제2026-125호 사회혁신공간 무인매점 사업자 공개모집 공고 사회혁신공간 무인매점(자동판매기) 사",
-        "period": "",
-        "org": "경기도사회적경제원",
-        "dept": "사회적경제지원팀",
-        "boardUrl": "https://gsic.or.kr/home/kor/M678040483/board.do?idx=cb00d1a0008a85e71a41b8741facbffed496229a073b196f441a81703dfe9fd1&act=detail",
-        "src": "auto",
-        "posted": "2026.11.10"
       },
       {
         "name": "2026년 경기도사회적경제원 4분기 성평등 캠페인 슬로건은 “포용적 조직문화_서로 다른 우리가 함께 일하기” 입니다.    이",
@@ -144,26 +163,6 @@
         "src": "auto",
         "posted": "2026.07.27",
         "target": "청년 신청유형 개인"
-      },
-      {
-        "name": "「2026년 현대백화점 사회적경제조직 팝업행사」참여기업 모집공고",
-        "period": "2026.07.09 ~ 2026.07.24",
-        "org": "경기도사회적경제원",
-        "dept": "사회적경제지원팀",
-        "boardUrl": "https://gsic.or.kr/home/kor/M232113179/business/apply/view.do?idx=cb00d1a0008a85e71a41b8741facbffe92247f6b30150b162085b8bdf307588b",
-        "src": "auto",
-        "posted": "2026.07.24",
-        "target": "사회적경제조직 신청유형 기업"
-      },
-      {
-        "name": "경기도 사회연대경제 청년 일경험 시범사업 참여기업 모집 공고",
-        "period": "2026.07.09 ~ 2026.07.13",
-        "org": "경기도사회적경제원",
-        "dept": "사회적경제지원팀",
-        "boardUrl": "https://gsic.or.kr/home/kor/M232113179/business/apply/view.do?idx=cb00d1a0008a85e71a41b8741facbffe1f4308cd7f42b2a678441499b0080354",
-        "src": "auto",
-        "posted": "2026.07.13",
-        "target": "사회적경제조직 신청유형 기업"
       }
     ],
     "anjeun": [],
@@ -438,14 +437,6 @@
         "org": "경기주택도시공사(GH)",
         "dept": "주거복지본부",
         "boardUrl": "https://www.gh.or.kr/gh/notice.do?mode=view&articleNo=65370&article.offset=0&articleLimit=10",
-        "src": "auto"
-      },
-      {
-        "name": "제안서 평가위원회 평가위원(후보자) 모집 공고［2027년 경기주거복지포털 운영 및 유지관리 용역］",
-        "period": "2026.11.16 ~ 2026.11.27",
-        "org": "경기주택도시공사(GH)",
-        "dept": "주거복지본부",
-        "boardUrl": "https://www.gh.or.kr/gh/notice.do?mode=view&articleNo=65356&article.offset=0&articleLimit=10",
         "src": "auto"
       }
     ],
