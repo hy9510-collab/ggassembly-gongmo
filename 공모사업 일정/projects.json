@@ -1,36 +1,9 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "source": "각 기관 공모 게시판 자동 수집 (Playwright)",
   "projects": {
     "uiwoon": [],
     "gihoek": [
-      {
-        "name": "2026년 장기요양기관 종사자 인식개선 공모전(수기·사...",
-        "period": "2026.09.10 ~ 2026.10.16",
-        "org": "경기도청",
-        "dept": "통합공모",
-        "boardUrl": "https://www.gg.go.kr/gongmo/bbs/boardView.do?bsIdx=923&bIdx=110905853&page=1&menuId=4433&bcIdx=0",
-        "src": "auto",
-        "posted": "2026.10.16"
-      },
-      {
-        "name": "경기도 1인가구 지원 사업 명칭(네이밍) 공모",
-        "period": "2026.07.23 ~ 2026.08.22",
-        "org": "경기도청",
-        "dept": "통합공모",
-        "boardUrl": "https://www.gg.go.kr/gongmo/bbs/boardView.do?bsIdx=923&bIdx=110903650&page=1&menuId=4433&bcIdx=0",
-        "src": "auto",
-        "posted": "2026.08.22"
-      },
-      {
-        "name": "2027년 신규사업 발굴 아이디어 공모전",
-        "period": "2026.07.01 ~ 2026.07.31",
-        "org": "경기도청",
-        "dept": "통합공모",
-        "boardUrl": "https://www.gg.go.kr/gongmo/bbs/boardView.do?bsIdx=923&bIdx=110902940&page=1&menuId=4433&bcIdx=0",
-        "src": "auto",
-        "posted": "2026.07.31"
-      },
       {
         "name": "2026년 입법 및 정책 제안대회",
         "period": "2026.09.01 ~ 2026.09.30",
@@ -70,24 +43,6 @@
       }
     ],
     "gyeongje": [
-      {
-        "name": "사회연대경제 사진공모전 「일상 속 가치있는 순간을 PI...",
-        "period": "2026.09.15 ~ 2026.10.25",
-        "org": "경기도청",
-        "dept": "통합공모",
-        "boardUrl": "https://www.gg.go.kr/gongmo/bbs/boardView.do?bsIdx=923&bIdx=110906123&page=1&menuId=4433&bcIdx=0",
-        "src": "auto",
-        "posted": "2026.10.25"
-      },
-      {
-        "name": "2026년 노동안전보건 사진·숏폼 동영상 공모전",
-        "period": "2026.08.03 ~ 2026.08.31",
-        "org": "경기도청",
-        "dept": "통합공모",
-        "boardUrl": "https://www.gg.go.kr/gongmo/bbs/boardView.do?bsIdx=923&bIdx=110904445&page=1&menuId=4433&bcIdx=0",
-        "src": "auto",
-        "posted": "2026.08.31"
-      },
       {
         "name": "경기도사회적경제원 공고 제2026-125호 사회혁신공간 무인매점 사업자 공개모집 공고 사회혁신공간 무인매점(자동판매기) 사",
         "period": "",
@@ -402,26 +357,7 @@
       }
     ],
     "nonghae": [],
-    "bokji": [
-      {
-        "name": "경기복지재단 유·무자녀 근로자 상생 아이디어 공모전",
-        "period": "2026.07.20 ~ 2026.08.17",
-        "org": "경기도청",
-        "dept": "통합공모",
-        "boardUrl": "https://www.gg.go.kr/gongmo/bbs/boardView.do?bsIdx=923&bIdx=110903566&page=1&menuId=4433&bcIdx=0",
-        "src": "auto",
-        "posted": "2026.08.17"
-      },
-      {
-        "name": "장애인학대 예방의 날 기념 숏폼 영상 공모전",
-        "period": "2026.04.13 ~ 2026.05.04",
-        "org": "경기도청",
-        "dept": "통합공모",
-        "boardUrl": "https://www.gg.go.kr/gongmo/bbs/boardView.do?bsIdx=923&bIdx=110895478&page=1&menuId=4433&bcIdx=0",
-        "src": "auto",
-        "posted": "2026.05.04"
-      }
-    ],
+    "bokji": [],
     "gunseol": [],
     "dosi": [
       {
@@ -479,17 +415,7 @@
         "posted": "2026.12.01"
       }
     ],
-    "yeoseong": [
-      {
-        "name": "온라인 여성경력개발센터 ‘꿈날개’ 숏폼 공모전",
-        "period": "2026.08.18 ~ 2026.09.14",
-        "org": "경기도청",
-        "dept": "통합공모",
-        "boardUrl": "https://www.gg.go.kr/gongmo/bbs/boardView.do?bsIdx=923&bIdx=110905151&page=1&menuId=4433&bcIdx=0",
-        "src": "auto",
-        "posted": "2026.09.14"
-      }
-    ],
+    "yeoseong": [],
     "gyoyuk1": [],
     "gyoyuk2": [
       {
