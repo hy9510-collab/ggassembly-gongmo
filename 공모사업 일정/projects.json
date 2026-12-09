@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "source": "각 기관 공모 게시판 자동 수집 (Playwright)",
   "projects": {
     "uiwoon": [],
@@ -168,86 +168,6 @@
     "anjeun": [],
     "munhwa": [
       {
-        "name": "2026 경기문화재단「경기젊은작가(New Blood)」작품구입 공모 최종 선정 결과 안내",
-        "period": "",
-        "org": "경기문화재단",
-        "dept": "문화예술본부",
-        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21746",
-        "src": "auto",
-        "posted": "2026.12.01",
-        "result": true,
-        "firstSeen": "2026.12.02"
-      },
-      {
-        "name": "2027 경기창작캠퍼스 선감생활문화센터 문화예술 활동가 통합 모집",
-        "period": "",
-        "org": "경기문화재단",
-        "dept": "문화예술본부",
-        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21744",
-        "src": "auto",
-        "posted": "2026.11.25"
-      },
-      {
-        "name": "2026 경기상상캠퍼스 신규 입주단체 모집 최종 선정 알림",
-        "period": "",
-        "org": "경기문화재단",
-        "dept": "문화예술본부",
-        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21406",
-        "src": "auto",
-        "posted": "2026.07.07"
-      },
-      {
-        "name": "2026년 경기지역학 연구 활성화 공모 지원 선정결과 공고",
-        "period": "",
-        "org": "경기문화재단",
-        "dept": "문화예술본부",
-        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/20974",
-        "src": "auto",
-        "posted": "2026.02.27",
-        "result": true,
-        "firstSeen": "2026.06.16"
-      },
-      {
-        "name": "2027 경기상상캠퍼스 단기 입주단체 모집 공고",
-        "period": "",
-        "org": "경기문화재단",
-        "dept": "문화예술본부",
-        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21727",
-        "src": "auto",
-        "posted": "2026.11.18"
-      },
-      {
-        "name": "AI 연계 예술교육 프로그램 개발 및 확산 <내 수업에 AI가 들어온다면> 지원사업 선정 결과",
-        "period": "",
-        "org": "경기문화재단",
-        "dept": "문화예술본부",
-        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21590",
-        "src": "auto",
-        "posted": "2026.09.30",
-        "result": true,
-        "firstSeen": "2026.10.01"
-      },
-      {
-        "name": "2026년 경기지역문화기획학교: 지역문화기획자 인턴십 과정 2기 <어느새 [ ] 기획자> 최종 선정 안내",
-        "period": "",
-        "org": "경기문화재단",
-        "dept": "문화예술본부",
-        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21508",
-        "src": "auto",
-        "posted": "2026.08.14"
-      },
-      {
-        "name": "2026 경기창작캠퍼스 공공갤러리 전시공간 지원 공모 선정 결과 안내",
-        "period": "",
-        "org": "경기문화재단",
-        "dept": "문화예술본부",
-        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21742",
-        "src": "auto",
-        "posted": "2026.11.24",
-        "result": true,
-        "firstSeen": "2026.12.05"
-      },
-      {
         "name": "2026년 직장운동경기부 창단지원 2차 공모 공고",
         "period": "2026.06.08 ~ 2026.07.09",
         "org": "경기도체육회",
@@ -323,6 +243,86 @@
         "src": "auto",
         "posted": "2025.09.01",
         "kind": "event"
+      },
+      {
+        "name": "2026 경기문화재단「경기젊은작가(New Blood)」작품구입 공모 최종 선정 결과 안내",
+        "period": "",
+        "org": "경기문화재단",
+        "dept": "문화예술본부",
+        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21746",
+        "src": "auto",
+        "posted": "2026.12.01",
+        "result": true,
+        "firstSeen": "2026.12.02"
+      },
+      {
+        "name": "2026 경기상상캠퍼스 신규 입주단체 모집 최종 선정 알림",
+        "period": "",
+        "org": "경기문화재단",
+        "dept": "문화예술본부",
+        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21406",
+        "src": "auto",
+        "posted": "2026.07.07"
+      },
+      {
+        "name": "2026년 경기지역학 연구 활성화 공모 지원 선정결과 공고",
+        "period": "",
+        "org": "경기문화재단",
+        "dept": "문화예술본부",
+        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/20974",
+        "src": "auto",
+        "posted": "2026.02.27",
+        "result": true,
+        "firstSeen": "2026.06.16"
+      },
+      {
+        "name": "2027 경기상상캠퍼스 단기 입주단체 모집 공고",
+        "period": "",
+        "org": "경기문화재단",
+        "dept": "문화예술본부",
+        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21727",
+        "src": "auto",
+        "posted": "2026.11.18"
+      },
+      {
+        "name": "AI 연계 예술교육 프로그램 개발 및 확산 <내 수업에 AI가 들어온다면> 지원사업 선정 결과",
+        "period": "",
+        "org": "경기문화재단",
+        "dept": "문화예술본부",
+        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21590",
+        "src": "auto",
+        "posted": "2026.09.30",
+        "result": true,
+        "firstSeen": "2026.10.01"
+      },
+      {
+        "name": "2026년 경기지역문화기획학교: 지역문화기획자 인턴십 과정 2기 <어느새 [ ] 기획자> 최종 선정 안내",
+        "period": "",
+        "org": "경기문화재단",
+        "dept": "문화예술본부",
+        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21508",
+        "src": "auto",
+        "posted": "2026.08.14"
+      },
+      {
+        "name": "2027 경기창작캠퍼스 선감생활문화센터 문화예술 활동가 통합 모집",
+        "period": "",
+        "org": "경기문화재단",
+        "dept": "문화예술본부",
+        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21744",
+        "src": "auto",
+        "posted": "2026.11.25"
+      },
+      {
+        "name": "2026 경기창작캠퍼스 공공갤러리 전시공간 지원 공모 선정 결과 안내",
+        "period": "",
+        "org": "경기문화재단",
+        "dept": "문화예술본부",
+        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21742",
+        "src": "auto",
+        "posted": "2026.11.24",
+        "result": true,
+        "firstSeen": "2026.12.05"
       },
       {
         "name": "2027년 경기아트센터 법률자문 변호사 공개모집 공고",
@@ -443,6 +443,15 @@
     ],
     "mirae": [
       {
+        "name": "2026년 양평군 중소기업 온라인 플랫폼 마케팅 지원사업 「매력양평몰」 입점 및 할인쿠폰 지원사업 모집 공고",
+        "period": "",
+        "org": "경기테크노파크",
+        "dept": "기업지원팀",
+        "boardUrl": "https://pms.gtp.or.kr/web/business/webBusinessView.do?b_idx=172357",
+        "src": "auto",
+        "posted": "2026.12.01"
+      },
+      {
         "name": "「2026년 안산시 국가기술거래플랫폼」 기술코칭 참여기업 추가모집 공고",
         "period": "",
         "org": "경기테크노파크",
@@ -452,31 +461,13 @@
         "posted": "2026.11.19"
       },
       {
-        "name": "2026년 양평군 중소기업 온라인 플랫폼 마케팅 지원사업 추가 모집 공고",
+        "name": "2026년 이천시 도·공예기업 맞춤형 온라인 마케팅 지원사업 참여기업 추가 모집공고",
         "period": "",
         "org": "경기테크노파크",
         "dept": "기업지원팀",
-        "boardUrl": "https://pms.gtp.or.kr/web/business/webBusinessView.do?b_idx=172355",
+        "boardUrl": "https://pms.gtp.or.kr/web/business/webBusinessView.do?b_idx=172359",
         "src": "auto",
-        "posted": "2026.11.17"
-      },
-      {
-        "name": "2026년 구리시 중소기업 온라인 플랫폼 마케팅 지원사업 참가 기업 모집 공고",
-        "period": "",
-        "org": "경기테크노파크",
-        "dept": "기업지원팀",
-        "boardUrl": "https://pms.gtp.or.kr/web/business/webBusinessView.do?b_idx=172354",
-        "src": "auto",
-        "posted": "2026.11.17"
-      },
-      {
-        "name": "2026년 양평군 중소기업 온라인 플랫폼 마케팅 지원사업 「매력양평몰」 입점 및 할인쿠폰 지원사업 모집 공고",
-        "period": "",
-        "org": "경기테크노파크",
-        "dept": "기업지원팀",
-        "boardUrl": "https://pms.gtp.or.kr/web/business/webBusinessView.do?b_idx=172357",
-        "src": "auto",
-        "posted": "2026.12.01"
+        "posted": "2026.12.09"
       }
     ],
     "yeoseong": [
