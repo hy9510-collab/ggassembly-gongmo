@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "source": "각 기관 공모 게시판 자동 수집 (Playwright)",
   "projects": {
     "uiwoon": [],
@@ -168,6 +168,17 @@
     "anjeun": [],
     "munhwa": [
       {
+        "name": "2027 경기창작캠퍼스 선감생활문화센터 문화예술 활동가 통합 모집 서류심의 결과 및 인터뷰심의 안내",
+        "period": "",
+        "org": "경기문화재단",
+        "dept": "문화예술본부",
+        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21768",
+        "src": "auto",
+        "posted": "2026.12.11",
+        "result": true,
+        "firstSeen": "2026.12.12"
+      },
+      {
         "name": "2026 경기문화재단「경기젊은작가(New Blood)」작품구입 공모 최종 선정 결과 안내",
         "period": "",
         "org": "경기문화재단",
@@ -235,17 +246,6 @@
         "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21744",
         "src": "auto",
         "posted": "2026.11.25"
-      },
-      {
-        "name": "2026 경기창작캠퍼스 공공갤러리 전시공간 지원 공모 선정 결과 안내",
-        "period": "",
-        "org": "경기문화재단",
-        "dept": "문화예술본부",
-        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21742",
-        "src": "auto",
-        "posted": "2026.11.24",
-        "result": true,
-        "firstSeen": "2026.12.05"
       },
       {
         "name": "2026년 직장운동경기부 창단지원 2차 공모 공고",
