@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "source": "각 기관 공모 게시판 자동 수집 (Playwright)",
   "projects": {
     "uiwoon": [],
@@ -93,7 +93,7 @@
         "period": "",
         "org": "경기도사회적경제원",
         "dept": "사회적경제지원팀",
-        "boardUrl": "https://gsic.or.kr/home/kor/M678040483/board.do?idx=cb00d1a0008a85e71a41b8741facbffed496229a073b196f441a81703dfe9fd1&act=detail",
+        "boardUrl": "https://gsic.or.kr/home/kor/M837392473/board.do?idx=cb00d1a0008a85e71a41b8741facbffed496229a073b196f441a81703dfe9fd1&act=detail",
         "src": "auto",
         "posted": "2026.11.10"
       },
@@ -102,7 +102,7 @@
         "period": "",
         "org": "경기도사회적경제원",
         "dept": "사회적경제지원팀",
-        "boardUrl": "https://gsic.or.kr/home/kor/M678040483/board.do?idx=cb00d1a0008a85e71a41b8741facbffec7f95997c130513d998b61614ff80da3&act=detail",
+        "boardUrl": "https://gsic.or.kr/home/kor/M837392473/board.do?idx=cb00d1a0008a85e71a41b8741facbffec7f95997c130513d998b61614ff80da3&act=detail",
         "src": "auto",
         "posted": "2026.11.09",
         "target": "도내 사회연대경제조직, 소셜벤처기업"
@@ -112,7 +112,7 @@
         "period": "2026.12.04 ~ 2026.12.17",
         "org": "경기도사회적경제원",
         "dept": "사회적경제지원팀",
-        "boardUrl": "https://gsic.or.kr/home/kor/M678040483/board.do?idx=cb00d1a0008a85e71a41b8741facbffe0ea8b77f0a566b1b0df978803f96afe8&act=detail",
+        "boardUrl": "https://gsic.or.kr/home/kor/M837392473/board.do?idx=cb00d1a0008a85e71a41b8741facbffe0ea8b77f0a566b1b0df978803f96afe8&act=detail",
         "src": "auto",
         "posted": "2026.12.04",
         "target": "도내 사회연대경제조직, 소셜벤처기업"
@@ -122,7 +122,7 @@
         "period": "2026.12.04 ~ 2026.12.17",
         "org": "경기도사회적경제원",
         "dept": "사회적경제지원팀",
-        "boardUrl": "https://gsic.or.kr/home/kor/M678040483/board.do?idx=cb00d1a0008a85e71a41b8741facbffe563c23cb9705cc00644fa3e7f5bec5cc&act=detail",
+        "boardUrl": "https://gsic.or.kr/home/kor/M837392473/board.do?idx=cb00d1a0008a85e71a41b8741facbffe563c23cb9705cc00644fa3e7f5bec5cc&act=detail",
         "src": "auto",
         "posted": "2026.12.04"
       },
@@ -131,7 +131,7 @@
         "period": "",
         "org": "경기도사회적경제원",
         "dept": "사회적경제지원팀",
-        "boardUrl": "https://gsic.or.kr/home/kor/M678040483/board.do?idx=cb00d1a0008a85e71a41b8741facbffe6e81e4a4a8fe359c7815b8bbac322f11&act=detail",
+        "boardUrl": "https://gsic.or.kr/home/kor/M837392473/board.do?idx=cb00d1a0008a85e71a41b8741facbffe6e81e4a4a8fe359c7815b8bbac322f11&act=detail",
         "src": "auto",
         "posted": "2026.10.20"
       },
@@ -140,7 +140,7 @@
         "period": "",
         "org": "경기도사회적경제원",
         "dept": "사회적경제지원팀",
-        "boardUrl": "https://gsic.or.kr/home/kor/M678040483/board.do?idx=cb00d1a0008a85e71a41b8741facbffe5902afdc816c96016c4e52f9c17dfff3&act=detail",
+        "boardUrl": "https://gsic.or.kr/home/kor/M837392473/board.do?idx=cb00d1a0008a85e71a41b8741facbffe5902afdc816c96016c4e52f9c17dfff3&act=detail",
         "src": "auto",
         "posted": "2026.09.23",
         "kind": "event"
@@ -150,19 +150,19 @@
         "period": "",
         "org": "경기도사회적경제원",
         "dept": "사회적경제지원팀",
-        "boardUrl": "https://gsic.or.kr/home/kor/M678040483/board.do?idx=cb00d1a0008a85e71a41b8741facbffe8b0f767f8b33b8107ca0838d410c40ad&act=detail",
+        "boardUrl": "https://gsic.or.kr/home/kor/M837392473/board.do?idx=cb00d1a0008a85e71a41b8741facbffe8b0f767f8b33b8107ca0838d410c40ad&act=detail",
         "src": "auto",
         "posted": "2026.09.01"
       },
       {
-        "name": "경기도 사회연대경제 청년 일경험 시범사업 참여청년 모집 공고",
-        "period": "2026.07.17 ~ 2026.07.27",
+        "name": "경기도 사회연대경제 청년 일경험 시범사업 참여기업 모집 공고",
+        "period": "2026.07.09 ~ 2026.07.13",
         "org": "경기도사회적경제원",
         "dept": "사회적경제지원팀",
-        "boardUrl": "https://gsic.or.kr/home/kor/M232113179/business/apply/view.do?idx=cb00d1a0008a85e71a41b8741facbffed7f025bbea3337e4e9c0819cea04edb8",
+        "boardUrl": "https://gsic.or.kr/home/kor/M232113179/business/apply/view.do?idx=cb00d1a0008a85e71a41b8741facbffe1f4308cd7f42b2a678441499b0080354",
         "src": "auto",
-        "posted": "2026.07.27",
-        "target": "청년 신청유형 개인"
+        "posted": "2026.07.13",
+        "target": "사회적경제조직 신청유형 기업"
       }
     ],
     "anjeun": [],
@@ -425,19 +425,11 @@
     "gunseol": [],
     "dosi": [
       {
-        "name": "「경기용인 플랫폼시티 복합지원센터(가칭) 모듈러 제작·설치·구매」 제안서 평가위원(후보자) 모집안내",
+        "name": "「2027년 GH 주택청약센터 / 주택관리 통합정보시스템 유지보수 용역」 제안서 평가위원 모집 안내",
         "period": "",
         "org": "경기주택도시공사(GH)",
         "dept": "주거복지본부",
-        "boardUrl": "https://www.gh.or.kr/gh/notice.do?mode=view&articleNo=65369&article.offset=0&articleLimit=10",
-        "src": "auto"
-      },
-      {
-        "name": "「결산지원(PA) 및 상시 회계자문 용역」제안서 평가위원(후보자) 공개모집",
-        "period": "",
-        "org": "경기주택도시공사(GH)",
-        "dept": "주거복지본부",
-        "boardUrl": "https://www.gh.or.kr/gh/notice.do?mode=view&articleNo=65370&article.offset=0&articleLimit=10",
+        "boardUrl": "https://www.gh.or.kr/gh/notice.do?mode=view&articleNo=65450&article.offset=0&articleLimit=10",
         "src": "auto"
       }
     ],
