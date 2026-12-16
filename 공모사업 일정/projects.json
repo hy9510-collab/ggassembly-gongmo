@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "source": "각 기관 공모 게시판 자동 수집 (Playwright)",
   "projects": {
     "uiwoon": [],
@@ -426,6 +426,14 @@
     ],
     "gunseol": [],
     "dosi": [
+      {
+        "name": "「심리상담 및 통합지원 프로그램 운영용역」 제안서 평가위원(후보자) 모집 안내",
+        "period": "",
+        "org": "경기주택도시공사(GH)",
+        "dept": "주거복지본부",
+        "boardUrl": "https://www.gh.or.kr/gh/notice.do?mode=view&articleNo=65452&article.offset=0&articleLimit=10",
+        "src": "auto"
+      },
       {
         "name": "「2027년 GH 주택청약센터 / 주택관리 통합정보시스템 유지보수 용역」 제안서 평가위원 모집 안내",
         "period": "",
