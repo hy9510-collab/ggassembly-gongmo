@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "source": "각 기관 공모 게시판 자동 수집 (Playwright)",
   "projects": {
     "uiwoon": [],
@@ -168,6 +168,15 @@
     "anjeun": [],
     "munhwa": [
       {
+        "name": "2027년 경기창작캠퍼스 정규 레지던시 입주예술인 모집 공고",
+        "period": "",
+        "org": "경기문화재단",
+        "dept": "문화예술본부",
+        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21781",
+        "src": "auto",
+        "posted": "2026.12.17"
+      },
+      {
         "name": "[공모] 경기 예술인의 집 영한전시 참여작가 모집 결과 안내",
         "period": "",
         "org": "경기문화재단",
@@ -177,17 +186,6 @@
         "posted": "2026.12.15",
         "result": true,
         "firstSeen": "2026.12.15"
-      },
-      {
-        "name": "2027 경기창작캠퍼스 선감생활문화센터 문화예술 활동가 통합 모집 서류심의 결과 및 인터뷰심의 안내",
-        "period": "",
-        "org": "경기문화재단",
-        "dept": "문화예술본부",
-        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21768",
-        "src": "auto",
-        "posted": "2026.12.11",
-        "result": true,
-        "firstSeen": "2026.12.12"
       },
       {
         "name": "2026 경기상상캠퍼스 신규 입주단체 모집 최종 선정 알림",
@@ -239,15 +237,15 @@
         "posted": "2026.08.14"
       },
       {
-        "name": "2026 경기문화재단「경기젊은작가(New Blood)」작품구입 공모 최종 선정 결과 안내",
+        "name": "2027 경기창작캠퍼스 선감생활문화센터 문화예술 활동가 통합 모집 서류심의 결과 및 인터뷰심의 안내",
         "period": "",
         "org": "경기문화재단",
         "dept": "문화예술본부",
-        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21746",
+        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21768",
         "src": "auto",
-        "posted": "2026.12.01",
+        "posted": "2026.12.11",
         "result": true,
-        "firstSeen": "2026.12.02"
+        "firstSeen": "2026.12.12"
       },
       {
         "name": "2026년 직장운동경기부 창단지원 2차 공모 공고",
