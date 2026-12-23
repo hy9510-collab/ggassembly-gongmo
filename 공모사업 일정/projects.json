@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "source": "각 기관 공모 게시판 자동 수집 (Playwright)",
   "projects": {
     "uiwoon": [],
@@ -168,6 +168,17 @@
     "anjeun": [],
     "munhwa": [
       {
+        "name": "2027 경기창작캠퍼스 선감생활문화센터 문화예술 활동가 선정 결과 안내",
+        "period": "",
+        "org": "경기문화재단",
+        "dept": "문화예술본부",
+        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21808",
+        "src": "auto",
+        "posted": "2026.12.18",
+        "result": true,
+        "firstSeen": "2026.12.23"
+      },
+      {
         "name": "2027년 경기창작캠퍼스 정규 레지던시 입주예술인 모집 공고",
         "period": "",
         "org": "경기문화재단",
@@ -235,17 +246,6 @@
         "posted": "2026.12.15",
         "result": true,
         "firstSeen": "2026.12.15"
-      },
-      {
-        "name": "2027 경기창작캠퍼스 선감생활문화센터 문화예술 활동가 통합 모집 서류심의 결과 및 인터뷰심의 안내",
-        "period": "",
-        "org": "경기문화재단",
-        "dept": "문화예술본부",
-        "boardUrl": "https://www.ggcf.kr/boards/businessNotices/articles/21768",
-        "src": "auto",
-        "posted": "2026.12.11",
-        "result": true,
-        "firstSeen": "2026.12.12"
       },
       {
         "name": "2026년 직장운동경기부 창단지원 2차 공모 공고",
