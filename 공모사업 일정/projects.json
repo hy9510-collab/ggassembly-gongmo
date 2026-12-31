@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source": "각 기관 공모 게시판 자동 수집 (Playwright)",
   "projects": {
     "uiwoon": [],
@@ -155,13 +155,13 @@
         "posted": "2026.09.01"
       },
       {
-        "name": "경기도 사회연대경제 청년 일경험 시범사업 참여기업 모집 공고",
-        "period": "2026.07.09 ~ 2026.07.13",
+        "name": "「2026년 경기도 협약매장 신규 입점 연계 품평회」 참여기업 모집공고",
+        "period": "2026.05.18 ~ 2026.06.02",
         "org": "경기도사회적경제원",
         "dept": "사회적경제지원팀",
-        "boardUrl": "https://gsic.or.kr/home/kor/M232113179/business/apply/view.do?idx=cb00d1a0008a85e71a41b8741facbffe1f4308cd7f42b2a678441499b0080354",
+        "boardUrl": "https://gsic.or.kr/home/kor/M232113179/business/apply/view.do?idx=cb00d1a0008a85e71a41b8741facbffe725c09f0348cfd1621d62ef71f8d0e50",
         "src": "auto",
-        "posted": "2026.07.13",
+        "posted": "2026.06.02",
         "target": "사회적경제조직 신청유형 기업"
       }
     ],
